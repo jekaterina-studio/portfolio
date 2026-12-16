@@ -11,6 +11,8 @@ import { localizedPath, routeSegments, type Locale } from '../lib/i18n';
 interface Props {
   locale: Locale;
   title?: string;
+  /** full <title> as written, without the ' - name' suffix (home page) */
+  docTitle?: string;
   description?: string;
   section?: SectionKey;
   hasTranslation?: boolean;
@@ -18,9 +20,9 @@ interface Props {
   /** extra class on <main>, e.g. for the one-screen home page */
   mainClass?: string;
 }
-const { locale, title, description, section, hasTranslation = true, noindex, mainClass } = Astro.props;
+const { locale, title, docTitle, description, section, hasTranslation = true, noindex, mainClass } = Astro.props;
 const segments = routeSegments(Astro.url.pathname);
-const fullTitle = title ? `${title} - ${site.name}` : site.name;
+const fullTitle = docTitle ?? (title ? `${title} - ${site.name}` : site.name);
 const alternates = hasTranslation ? (['it', 'en'] as const) : [locale];
 ---
 <!doctype html>
