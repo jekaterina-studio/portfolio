@@ -11,26 +11,36 @@ media:
 - layout: series
   format: portrait
   images:
-  - file: ../../../assets/images/projects/qclub/qclub-01.jpg
-    alt:
-      it: Ritratto di profilo di una persona con occhiali scuri, illuminata da luci blu durante un evento al QClub
-      en: Profile portrait of a person in dark glasses, lit by blue lights during an event at QClub
-    caption: photo by fredo marzitelli for qlab by qclub
-  - file: ../../../assets/images/projects/qclub/qclub-02.jpg
-    alt:
-      it: Pubblico in controluce con le braccia alzate davanti a luci arancioni durante un evento al QClub
-      en: Crowd silhouetted with raised arms against orange lights during an event at QClub
-    caption: "photo by sofia ballabeni for ratava with qclub\n**dj set illumination by me**"
-  - file: ../../../assets/images/projects/qclub/qclub-03.jpg
-    alt:
-      it: Dafne Bohemien in scena sotto un fascio di luce bianca durante la serata QLab al QClub
-      en: Dafne Bohemien on stage under a beam of white light during the QLab night at QClub
-    caption: "performance light coordination, on stage dafne bohemien for qlab night\nphoto by daniele caprioli"
   - file: ../../../assets/images/projects/qclub/qclub-04.jpg
     alt:
       it: Jekaterina Kanevskaja con occhiali scuri alla console luci, illuminata di verde
       en: Jekaterina Kanevskaja in dark glasses at the lighting console, lit in green
     caption: me by sofia ballabeni
+  - file: ../../../assets/images/projects/qclub/qclub-05.jpg
+    alt:
+      it: Fasci di luce bianca nel fumo sopra il pubblico in controluce al QClub
+      en: White light beams through haze above a silhouetted crowd at QClub
+    caption: photo by daniele caprioli
+  - file: ../../../assets/images/projects/qclub/qclub-06.jpg
+    alt:
+      it: Persone che ballano in una luce arancione con fumo e fasci di luce al QClub
+      en: People dancing in orange light with haze and light beams at QClub
+    caption: photo by daniele caprioli
+  - file: ../../../assets/images/projects/qclub/qclub-07.jpg
+    alt:
+      it: Due DJ alla console sotto una fila di fasci di luce ambra al QClub
+      en: Two DJs at the console beneath a row of amber light beams at QClub
+    caption: photo by daniele caprioli
+  - file: ../../../assets/images/projects/qclub/qclub-02.jpg
+    alt:
+      it: Pubblico in controluce con le braccia alzate davanti a luci arancioni durante un evento al QClub
+      en: Crowd silhouetted with raised arms against orange lights during an event at QClub
+    caption: "photo by sofia ballabeni for ratava with qclub\ndj set illumination by me"
+  - file: ../../../assets/images/projects/qclub/qclub-03.jpg
+    alt:
+      it: Dafne Bohemien in scena sotto un fascio di luce bianca durante la serata QLab al QClub
+      en: Dafne Bohemien on stage under a beam of white light during the QLab night at QClub
+    caption: "performance light coordination, on stage dafne bohemien for qlab night\nphoto by daniele caprioli"
 documents: []
 parentText:
   it: 'Cliente: QClub'
